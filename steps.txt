@@ -1,0 +1,31 @@
+1. Launch two EC2 instances from AWS Console
+2. For Each instance create key pair like ppk
+3. Connect through ssh client or EC2 Console
+4. Switch to root user "sudo su - or sudo -i"
+5. Create a password for ubuntu "passwd ubuntu"
+6. Open Terminal go to your key directory and execute the below command
+   scp  ansible1.ppk ubuntu@13.221.40.228:~/ansible1.ppk
+   scp <your-key.ppk> ubuntu@<remote-IP>:<your project path>
+7. Change names for machines through the command as "hostnamectl set-hostname <controller node> and <managed node>
+8. bash --> to save the session
+9. Install ansible on one machine i.e controller node machine
+10.Download puttygen tools it is used to convert ppk key to pem keys
+	sudo apt-get update && sudo apt-get install putty-tools -y
+	puttygen my-key.ppk -O private-openssh -o my-key.pem
+11.In Ubuntu user create one hosts.ini file and ansible.cfg file
+12 In hosts.ini file
+	[mymachine]
+	3.81.0.191 ansible_user=ubuntu ansible_ssh_private_key_file=~/my-key.pem
+13. In ansible.cfg file
+	[defaults]
+	inventory = ./hosts.ini
+	remote_user = ubuntu
+	private_key_file = ~/my-key.pem
+	host_key_checking = False
+14. Check the connect between two machines
+	ansible mymachine -i hosts.ini -m ping -u ubuntu --private-key ~/my-key.pem
+15. If connection works fine
+	ansible <ur host name / ip address of managednode / name of your ip> -m ping
+16. ansible mymachine -i hosts.ini -m ping
+17. For install any packages from controller to managernode
+	ansible mymachine -m apt -a "name=apache2 state=present update_cache=yes" --become

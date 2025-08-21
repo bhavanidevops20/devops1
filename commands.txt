@@ -1,0 +1,89 @@
+ 1  ls
+    2  git pull https://github.com/Devivaraprasadreddy/ansible-aws-aws.git
+    3  ls
+    4  git clone https://github.com/Devivaraprasadreddy/ansible-aws-aws.git
+    5  ls
+    6  mv ansible.ssh /root/ansible-aws-aws/
+    7  ls
+    8  cd ansible-aws-aws/
+    9  git add .
+   10  git commit -m ansible installation file added
+   11  ssh-keygen -t rsa -b 4096 -C devivaraprasad55@gmail.com
+   12  ls
+   13  git commit -m ansible installation file added
+   14  cat ~/.ssh/id_rsa.pub
+   15  git commit -m ansible installation file added
+   16  git push origin main
+   17  cd ..
+   18  git clone git@github.com:Devivaraprasadreddy/ansible-aws-aws.git
+   19  ls
+   20  mkdir file
+   21  cd file/
+   22  git clone git@github.com:Devivaraprasadreddy/ansible-aws-aws.git
+   23  ls
+   24  mv ansible-aws-aws/ -p /root/
+   25  mv ansible-aws-aws/  /root/
+   26  ls
+   27  cd
+   28  ls
+   29  cd ansible-aws-aws/
+   30  ls
+   31  mv ansible.ssh /root/file/ansible-aws-aws/
+   32  cd
+   33  cd file/
+   34  ls
+   35  cd
+   36  rm ansible-aws-aws/
+   37  rm -rf ansible-aws-aws/
+   38  cd file/
+   39  ls
+   40  mv * ..
+   41  cd
+   42  ls
+   43  cd ansible-aws-aws/
+   44  ls
+   45  git add .
+   46  git status
+   47  git commit -m ansible installatio added
+   48  systemctl restart sshssh ubuntu@52.55.139.168
+   49  ssh ubuntu@52.55.139.168
+   50  clear
+   51  ls
+   52  clear
+   53  ls -l
+   54  clear
+   55  sudo su ubuntu
+   56  vi /etc/ssh/sshd_config
+   57  passwd
+   58  bash
+   59  sudo su ubuntu
+   60  sudo apt update
+   61  clear
+   62  vi ansible.ssh
+   63  ls
+   64  cat ansible.ssh 
+   65  chmod +x ansible.ssh 
+   66  ./ansible.ssh 
+   67  clear
+   68  vi ansible.ssh 
+   69  ./ansible.ssh 
+   70  clear
+   71  passwd ubuntu 
+   72  bash
+   73  clear
+   74  hostnamectl set-hostname contoller node &&  bash
+   75  hostnamectl set-hostname contoller-node &&  bash
+   76  systemctl restart ssh
+   77  ls
+   78  cd
+   79  ls
+   80  touch myfile.txt
+   81  ls
+   82  scp -i myfile.txt -i /root/.ssh/ansible root@52.55.139.168:/root/
+   83  scp  myfile.txt -i /root/.ssh/ansible root@52.55.139.168:/root/
+   84  ls
+   85  echo hai my name is reddy > myfile.txt 
+   86  cat myfile.txt 
+   87  scp  myfile.txt -i /root/.ssh/ansible root@52.55.139.168:/root/
+   88  clear
+   89  history
